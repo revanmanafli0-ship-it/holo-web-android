@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  HoloWeb - Independent Open-Source Web Browser for Legacy and Modern Android
+  Copyright (C) 2026 Revan Manaflı
+  Licensed under GNU GPLv3.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

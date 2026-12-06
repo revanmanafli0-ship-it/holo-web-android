@@ -1,0 +1,25 @@
+Categories:
+  - Internet
+License: GPL-3.0-or-later
+AuthorName: Revan Manaflı
+AuthorEmail: revanmanafli0@gmail.com
+AutoName: HoloWeb
+Summary: Independent Holo browser (API 10-36) with Tor, Security Mode & forensics tools
+Description: |-
+  HoloWeb is an independent GNU GPLv3 open-source web browser for Android 2.3.3+
+  to modern Android (API 10-36) with authentic Holo Dark/Light UI, OLED/E-Ink Eco
+  mode, zero AndroidX/Play Services bloat, and a custom HTML5/CSS3 Canvas engine.
+  Includes built-in Tor daemon & Orbot/Tor Browser SOCKS5 fallback, Pluggable
+  Transports (obfs4, WebTunnel HTTPS WebSocket framing, Snowflake, meek, conjure),
+  Dark Web Mode, Zero-Leak Security Enhancement Mode (HTTPS-only clearnet,
+  JS sandbox toggle/NoJS, DoH/DoT without system DNS fallback, First-Party Cookie
+  Isolation, strict HSTS & TOFU SPKI pinning, AEAD ciphers, FLAG_SECURE, private IME,
+  HAR secret redaction), Radix adblocker, Gemini/Gopher/Finger protocols, TLS/DNS/
+  WHOIS/DOM/HTTP/WS forensics, MHT/WARC offline vault, token-secured LAN Bridge,
+  HoloRelay, AES-256 encrypted backups, Command Palette, and 16 languages with RTL.
+SourceCode: https://github.com/revanmanafli0-ship-it/holo-web-android
+IssueTracker: https://github.com/revanmanafli0-ship-it/holo-web-android/issues
+RepoType: git
+Repo: https://github.com/revanmanafli0-ship-it/holo-web-android.git
+CurrentVersion: '1.0'
+CurrentVersionCode: 10202

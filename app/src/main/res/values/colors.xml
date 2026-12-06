@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  HoloWeb - Independent Open-Source Web Browser for Legacy and Modern Android
+  Copyright (C) 2026 Revan Manaflı
+  Licensed under GNU GPLv3.
+-->
+<resources>
+    <color name="holo_blue_light">#FF33B5E5</color>
+    <color name="holo_blue_dark">#FF0099CC</color>
+    <color name="holo_blue_bright">#FF00DDFF</color>
+    <color name="holo_blue_pressed">#6633B5E5</color>
+    <color name="holo_blue_focused">#3333B5E5</color>
+    <color name="holo_green_secure">#FF99CC00</color>
+    <color name="holo_orange_warn">#FFFFBB33</color>
+    <color name="holo_red_danger">#FFFF4444</color>
+
+    <color name="holo_dark_bg">#FF111111</color>
+    <color name="holo_dark_surface">#FF1A1A1A</color>
+    <color name="holo_dark_tab_active">#FF222222</color>
+    <color name="holo_dark_tab_inactive">#FF141414</color>
+    <color name="holo_dark_divider">#FF333333</color>
+    <color name="holo_dark_text_primary">#FFF3F3F3</color>
+    <color name="holo_dark_text_secondary">#FF999999</color>
+    <color name="holo_dark_hint">#FF666666</color>
+
+    <color name="holo_light_bg">#FFF3F3F3</color>
+    <color name="holo_light_surface">#FFE6E6E6</color>
+    <color name="holo_light_tab_active">#FFFFFFFF</color>
+    <color name="holo_light_tab_inactive">#FFDCDCDC</color>
+    <color name="holo_light_divider">#FFCCCCCC</color>
+    <color name="holo_light_text_primary">#FF222222</color>
+    <color name="holo_light_text_secondary">#FF666666</color>
+    <color name="holo_light_hint">#FF999999</color>
+</resources>

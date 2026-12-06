@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  HoloWeb - Independent Open-Source Web Browser for Legacy and Modern Android
+  Copyright (C) 2026 Revan Manaflı
+  Licensed under GNU GPLv3.
+-->
+<resources>
+    <dimen name="holo_touch_target_min">48dp</dimen>
+    <dimen name="holo_tab_strip_height">38dp</dimen>
+    <dimen name="holo_tab_min_width">128dp</dimen>
+    <dimen name="holo_tab_max_width">216dp</dimen>
+    <dimen name="holo_toolbar_height">48dp</dimen>
+    <dimen name="holo_progress_height">2dp</dimen>
+    <dimen name="holo_divider_thickness">1dp</dimen>
+    <dimen name="holo_underline_idle">1dp</dimen>
+    <dimen name="holo_underline_focused">2dp</dimen>
+    <dimen name="holo_underline_wing">6dp</dimen>
+    <dimen name="holo_padding_small">4dp</dimen>
+    <dimen name="holo_padding_medium">8dp</dimen>
+    <dimen name="holo_padding_large">12dp</dimen>
+    <dimen name="holo_text_url">14sp</dimen>
+    <dimen name="holo_text_tab">12sp</dimen>
+    <dimen name="holo_text_body">14sp</dimen>
+</resources>

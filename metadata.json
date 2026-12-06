@@ -1,0 +1,6 @@
+{
+  "name": "HoloWeb",
+  "description": "Independent GNU GPLv3 Android 4.x Holo browser (API 10-36) with built-in Tor + bridges (obfs4/WebTunnel/Snowflake/meek/conjure), Dark Web Mode, Security Enhancement Mode (HTTPS-only, NoJS, zero-leak DoH/DoT, FPI, TOFU/HSTS, AEAD, FLAG_SECURE), native HTML5/CSS3 Canvas engine, Gemini/Gopher/Finger, forensics suite, offline MHT/WARC vault, AES-256 backups, and 16 languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

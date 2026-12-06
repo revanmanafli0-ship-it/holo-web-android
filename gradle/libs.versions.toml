@@ -1,0 +1,23 @@
+[versions]
+agp = "9.1.1"
+junit = "4.13.2"
+kotlin = "2.4.21"
+core = "1.6.1"
+kotlinxCoroutinesAndroid = "1.10.2"
+robolectric = "4.16.1"
+multidex = "2.0.1"
+kmpTorRuntime = "2.6.0"
+kmpTorResource = "409.5.0"
+
+[libraries]
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-core = { group = "androidx.test", name = "core", version.ref = "core" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlinxCoroutinesAndroid" }
+robolectric = { group = "org.robolectric", name = "robolectric", version.ref = "robolectric" }
+androidx-multidex = { group = "androidx.multidex", name = "multidex", version.ref = "multidex" }
+kmp-tor-runtime = { group = "io.matthewnelson.kmp-tor", name = "runtime", version.ref = "kmpTorRuntime" }
+kmp-tor-resource-exec-tor-gpl = { group = "io.matthewnelson.kmp-tor", name = "resource-exec-tor-gpl", version.ref = "kmpTorResource" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+

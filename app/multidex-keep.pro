@@ -1,0 +1,7 @@
+-keep class org.holo.web.** { *; }
+-keep class androidx.multidex.** { *; }
+-keep class kotlin.Unit { *; }
+-keep class kotlin.jvm.internal.** { *; }
+-keep class kotlin.collections.** { *; }
+-keep class kotlin.text.** { *; }
+-keep class kotlin.ranges.** { *; }

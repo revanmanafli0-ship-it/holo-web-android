@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  HoloWeb - Independent Open-Source Web Browser for Legacy and Modern Android
+  Copyright (C) 2026 Revan Manaflı
+  Licensed under GNU GPLv3.
+-->
+<resources>
+    <style name="HoloWebBaseTheme" parent="@android:style/Theme.NoTitleBar">
+        <item name="android:windowBackground">@color/holo_dark_bg</item>
+        <item name="android:textColorPrimary">@color/holo_dark_text_primary</item>
+        <item name="android:textColorSecondary">@color/holo_dark_text_secondary</item>
+        <item name="android:listDivider">@color/holo_dark_divider</item>
+    </style>
+
+    <style name="HoloWebTheme.Dark" parent="HoloWebBaseTheme">
+        <item name="android:windowBackground">@color/holo_dark_bg</item>
+    </style>
+
+    <style name="HoloWebTheme.Light" parent="HoloWebBaseTheme">
+        <item name="android:windowBackground">@color/holo_light_bg</item>
+        <item name="android:textColorPrimary">@color/holo_light_text_primary</item>
+        <item name="android:textColorSecondary">@color/holo_light_text_secondary</item>
+        <item name="android:listDivider">@color/holo_light_divider</item>
+    </style>
+</resources>
