@@ -1,0 +1,1 @@
+Initial release of HoloWeb 1.0 (Altair) for Android API 10-36.
